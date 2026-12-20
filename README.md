@@ -18,3 +18,15 @@ Requires Unity 6000.7 or newer and RPGFramework.Core.SharedTypes.
 ```csharp
 fieldArgsStore.Set(new FieldArgs(Fnv1a64.Hash("Town"), 0));
 ```
+
+## Installation
+
+Add these lines to the `dependencies` in your project's `Packages/manifest.json`: the package's own line, and one for
+every framework package it uses, each at its release. Unity's Package Manager fetches a git package's dependencies only
+from a registry, never from their repositories, so they must be listed too. If another package's list has already added
+a line, it is the same line.
+
+```json
+"com.rpgframework.core.sharedtypes": "https://github.com/KandyMan1990/RPGFramework.Core.SharedTypes.git#v0.4.0",
+"com.rpgframework.field.sharedtypes": "https://github.com/KandyMan1990/RPGFramework.Field.SharedTypes.git#v0.4.0"
+```
